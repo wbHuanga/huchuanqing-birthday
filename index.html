@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>胡传青 · 二十岁生日快乐</title>
+<meta name="description" content="胡传青二十岁生日惊喜页：揭幕、生日帽、蛋糕雨与祝福。" />
+<meta name="theme-color" content="#08050f" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2308050f' stroke='%23e9c377' stroke-width='2'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Georgia' text-anchor='middle' fill='%23e9c377'%3E20%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-locked">
+
+<!-- ══════════════ 固定背景层 ══════════════ -->
+<div class="sky" aria-hidden="true">
+  <div class="orb orb--1"></div>
+  <div class="orb orb--2"></div>
+  <div class="orb orb--3"></div>
+  <div class="stars" id="stars"></div>
+  <div class="vignette"></div>
+  <div class="grain"></div>
+  <div class="rain" id="rain"></div>
+</div>
+
+<!-- ══════════════ 揭幕 ══════════════ -->
+<div class="veil" id="veil">
+  <div class="curtain curtain--l" aria-hidden="true"></div>
+  <div class="curtain curtain--r" aria-hidden="true"></div>
+
+  <div class="seal" id="seal">
+    <div class="seal__disc">
+      <div class="seal__halo"></div>
+      <div class="seal__ring"></div>
+      <div class="seal__ring seal__ring--2"></div>
+      <p class="seal__eyebrow">HAPPY BIRTHDAY</p>
+      <p class="seal__num">20</p>
+      <p class="seal__name">胡 传 青</p>
+    </div>
+    <p class="seal__hint">一份为你准备的惊喜 · 点开看看</p>
+    <button class="seal__btn" id="openBtn" type="button">
+      <span>揭 幕</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" /></svg>
+    </button>
+    <p class="seal__tip">建议开启声音 ♪</p>
+  </div>
+</div>
+
+<!-- ══════════════ 主舞台 ══════════════ -->
+<main class="stage" id="stage">
+
+  <!-- ── Hero ── -->
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="eyebrow"><i></i><span>2026 · 二十岁生日特辑</span><i></i></p>
+
+      <h1 class="name">
+        <span class="name__char" style="--i:0">胡</span><span class="name__char" style="--i:1">传</span><span class="name__char" style="--i:2">青</span>
+      </h1>
+
+      <p class="hero__sub">二 &nbsp;十 &nbsp;岁 &nbsp;· &nbsp;生 &nbsp;日 &nbsp;快 &nbsp;乐</p>
+
+      <p class="hero__line">今天，全世界的灯都为你亮着。</p>
+
+      <div class="hero__actions">
+        <button class="btn btn--gold" id="wishBtn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M5.6 6.6l2.1 2.1M3 13h3M18 13h3M16.3 8.7l2.1-2.1"/><path d="M8 21h8M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+          吹蜡烛许愿
+        </button>
+        <button class="btn btn--ghost" id="fireworkBtn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/><circle cx="12" cy="12" r="2.5"/></svg>
+          放一场烟花
+        </button>
+      </div>
+    </div>
+
+    <div class="frame-wrap" id="frameWrap">
+    <figure class="frame" id="frame">
+      <div class="frame__glow"></div>
+      <div class="frame__ring"></div>
+      <div class="frame__photo">
+        <img class="frame__img" src="assets/portrait.jpg" alt="胡传青的照片，头戴生日帽" />
+        <img class="frame__hat" id="hat" src="assets/hat.png" alt="" />
+        <div class="frame__gloss"></div>
+      </div>
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <span class="frame__badge">20</span>
+      <span class="frame__spark s1">✦</span>
+      <span class="frame__spark s2">✦</span>
+      <span class="frame__spark s3">✦</span>
+      <span class="frame__spark s4">✦</span>
+    </figure>
+    </div>
+
+    <a class="scroll-hint" href="#bless" aria-label="向下浏览">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ── 祝福语 ── -->
+  <section class="bless" id="bless">
+    <header class="sec-head reveal">
+      <p class="sec-kicker">BLESSINGS</p>
+      <h2 class="sec-title">写在二十岁的<em>祝福</em></h2>
+      <p class="sec-desc">愿这些句子，替我们说出还没来得及说的话。</p>
+    </header>
+
+    <div class="cards">
+      <article class="card reveal" style="--d:0">
+        <span class="card__ico">
+          <svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.4 5.9.8-4.3 4 1.1 5.8L12 16.2 6.8 19l1.1-5.8-4.3-4 5.9-.8z"/></svg>
+        </span>
+        <h3>所求皆如愿</h3>
+        <p>愿你想去的地方都能抵达，你想成为的样子，正在下一个路口等你。</p>
+      </article>
+
+      <article class="card reveal" style="--d:1">
+        <span class="card__ico">
+          <svg viewBox="0 0 24 24"><path d="M20 13.5A8.5 8.5 0 0 1 10.5 4a8.5 8.5 0 1 0 9.5 9.5z"/></svg>
+        </span>
+        <h3>眼里有星，心里有火</h3>
+        <p>二十岁的光，不必照亮所有人，先照亮你自己要走的那条路就好。</p>
+      </article>
+
+      <article class="card reveal" style="--d:2">
+        <span class="card__ico">
+          <svg viewBox="0 0 24 24"><path d="M20 12v8H4v-8"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7S9 7 8 5.5 8 2 9.5 2 12 7 12 7zM12 7s3 0 4-1.5S16 2 14.5 2 12 7 12 7z"/></svg>
+        </span>
+        <h3>把日子过成甜的</h3>
+        <p>愿你今年吃得香、睡得好、笑得大声，烦恼像蜡烛一样，一吹就散。</p>
+      </article>
+
+      <article class="card reveal" style="--d:3">
+        <span class="card__ico">
+          <svg viewBox="0 0 24 24"><path d="M20.8 8.6a5.5 5.5 0 0 0-8.8-1.4L12 7.3l-.1-.1A5.5 5.5 0 0 0 3.2 8.6c-.8 2 .2 4.3 1.9 6L12 21l6.9-6.4c1.7-1.7 2.7-4 1.9-6z"/></svg>
+        </span>
+        <h3>被世界温柔以待</h3>
+        <p>愿有人陪你看凌晨的月亮，也愿你在没有人陪的时候，依然过得很好。</p>
+      </article>
+    </div>
+
+    <article class="letter reveal">
+      <p class="letter__kicker">— 致二十岁的你 —</p>
+      <p class="letter__text">
+        二十岁，是可以犯错、可以重来、可以把「以后再说」改成「现在就去做」的年纪。<br />
+        别急着长大，也别怕走慢一点。<br />
+        愿你此后的每一年，都比这一年更亮一点。
+      </p>
+      <p class="letter__sign">生日快乐，胡传青 <span>✦</span></p>
+    </article>
+  </section>
+
+  <!-- ── 蛋糕 ── -->
+  <section class="cake" id="cake">
+    <header class="sec-head reveal">
+      <p class="sec-kicker">MAKE A WISH</p>
+      <h2 class="sec-title">吹灭蜡烛，<em>愿望就开始了</em></h2>
+      <p class="sec-desc">闭上眼，想一件最想实现的事。</p>
+    </header>
+
+    <div class="cake-stage reveal">
+      <div class="cake-glow"></div>
+      <svg class="cake-svg" viewBox="0 0 420 400" role="img" aria-label="二十岁生日蛋糕" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="gCream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6e6"/><stop offset="1" stop-color="#f2dcb8"/></linearGradient>
+<linearGradient id="gRose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9dbb"/><stop offset=".55" stop-color="#f07aa2"/><stop offset="1" stop-color="#d64f80"/></linearGradient>
+<linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset=".45" stop-color="#e9c377"/><stop offset="1" stop-color="#a8762a"/></linearGradient>
+<linearGradient id="gPlate" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2a52"/><stop offset=".5" stop-color="#8d7aa8"/><stop offset="1" stop-color="#33254a"/></linearGradient>
+<radialGradient id="gFlame" cx=".5" cy=".62" r=".62"><stop offset="0" stop-color="#fffdf2"/><stop offset=".4" stop-color="#ffe08a"/><stop offset=".78" stop-color="#ff9a2e"/><stop offset="1" stop-color="#ff6a00" stop-opacity=".1"/></radialGradient>
+<filter id="fGlow" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="fSoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse cx="210" cy="368" rx="150" ry="14" fill="#1a0b26" opacity=".55" filter="url(#fSoft)"/>
+<ellipse cx="210" cy="360" rx="172" ry="17" fill="url(#gPlate)"/>
+<ellipse cx="210" cy="354" rx="150" ry="11" fill="#150a22" opacity=".55"/>
+<path d="M60 252h300v80a12 12 0 0 1-12 12H72a12 12 0 0 1-12-12z" fill="url(#gRose)"/>
+<path d="M74 258v74" stroke="#ffffff" stroke-opacity=".18" stroke-width="10" stroke-linecap="round"/>
+<circle cx="60.0" cy="261.0" r="17" fill="url(#gCream)"/>
+<circle cx="79.0" cy="271.2" r="14" fill="url(#gCream)"/>
+<circle cx="98.0" cy="275.0" r="14" fill="url(#gCream)"/>
+<circle cx="117.0" cy="277.5" r="17" fill="url(#gCream)"/>
+<circle cx="136.0" cy="279.3" r="14" fill="url(#gCream)"/>
+<circle cx="155.0" cy="280.5" r="14" fill="url(#gCream)"/>
+<circle cx="174.0" cy="281.4" r="17" fill="url(#gCream)"/>
+<circle cx="193.0" cy="281.9" r="14" fill="url(#gCream)"/>
+<circle cx="212.0" cy="282.0" r="14" fill="url(#gCream)"/>
+<circle cx="231.0" cy="281.8" r="17" fill="url(#gCream)"/>
+<circle cx="250.0" cy="281.2" r="14" fill="url(#gCream)"/>
+<circle cx="269.0" cy="280.3" r="14" fill="url(#gCream)"/>
+<circle cx="288.0" cy="278.9" r="17" fill="url(#gCream)"/>
+<circle cx="307.0" cy="277.0" r="14" fill="url(#gCream)"/>
+<circle cx="326.0" cy="274.3" r="14" fill="url(#gCream)"/>
+<circle cx="345.0" cy="270.2" r="17" fill="url(#gCream)"/>
+<ellipse cx="210" cy="252" rx="150" ry="21" fill="url(#gCream)"/>
+<ellipse cx="210" cy="252" rx="134" ry="17" fill="#ffffff" opacity=".34"/>
+<path d="M104 176h212v70a12 12 0 0 1-12 12H116a12 12 0 0 1-12-12z" fill="url(#gCream)"/>
+<path d="M118 182v64" stroke="#ffffff" stroke-opacity=".18" stroke-width="10" stroke-linecap="round"/>
+<circle cx="104.0" cy="185.0" r="15" fill="#ffb3cb"/>
+<circle cx="123.0" cy="194.7" r="12" fill="#ffb3cb"/>
+<circle cx="142.0" cy="198.0" r="12" fill="#ffb3cb"/>
+<circle cx="161.0" cy="200.1" r="15" fill="#ffb3cb"/>
+<circle cx="180.0" cy="201.3" r="12" fill="#ffb3cb"/>
+<circle cx="199.0" cy="201.9" r="12" fill="#ffb3cb"/>
+<circle cx="218.0" cy="202.0" r="15" fill="#ffb3cb"/>
+<circle cx="237.0" cy="201.4" r="12" fill="#ffb3cb"/>
+<circle cx="256.0" cy="200.3" r="12" fill="#ffb3cb"/>
+<circle cx="275.0" cy="198.4" r="15" fill="#ffb3cb"/>
+<circle cx="294.0" cy="195.4" r="12" fill="#ffb3cb"/>
+<circle cx="313.0" cy="189.0" r="12" fill="#ffb3cb"/>
+<ellipse cx="210" cy="176" rx="106" ry="17" fill="#ffb3cb"/>
+<ellipse cx="210" cy="176" rx="90" ry="13" fill="#ffffff" opacity=".34"/>
+<path d="M146 112h128v56a12 12 0 0 1-12 12H158a12 12 0 0 1-12-12z" fill="url(#gRose)"/>
+<path d="M160 118v50" stroke="#ffffff" stroke-opacity=".18" stroke-width="10" stroke-linecap="round"/>
+<circle cx="146.0" cy="121.0" r="13" fill="url(#gCream)"/>
+<circle cx="165.0" cy="128.8" r="10" fill="url(#gCream)"/>
+<circle cx="184.0" cy="131.1" r="10" fill="url(#gCream)"/>
+<circle cx="203.0" cy="131.9" r="13" fill="url(#gCream)"/>
+<circle cx="222.0" cy="131.8" r="10" fill="url(#gCream)"/>
+<circle cx="241.0" cy="130.6" r="10" fill="url(#gCream)"/>
+<circle cx="260.0" cy="127.9" r="13" fill="url(#gCream)"/>
+<ellipse cx="210" cy="112" rx="64" ry="11" fill="url(#gCream)"/>
+<ellipse cx="210" cy="112" rx="48" ry="7" fill="#ffffff" opacity=".34"/>
+<circle cx="96" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="122" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="148" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="174" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="200" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="226" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="252" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="278" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="304" cy="300" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="126" cy="214" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="150" cy="214" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="174" cy="214" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="198" cy="214" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="222" cy="214" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="246" cy="214" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="270" cy="214" r="3" fill="url(#gGold)" opacity=".9"/>
+<circle cx="294" cy="214" r="3" fill="url(#gGold)" opacity=".9"/>
+<g>
+<rect x="168" y="276" width="84" height="46" rx="10" fill="#8c2350" opacity=".55"/>
+<rect x="168" y="272" width="84" height="46" rx="10" fill="none" stroke="url(#gGold)" stroke-width="2"/>
+<text x="210" y="308" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="34" font-weight="700" fill="#fff6e6" stroke="url(#gGold)" stroke-width="1.1">20</text>
+</g>
+<rect x="169.8" y="203.5" width="6" height="2.4" rx="1.2" fill="#ffd9e4" opacity=".85" transform="rotate(117 169.8 203.5)"/>
+<rect x="283.3" y="200.7" width="6" height="2.4" rx="1.2" fill="#fff" opacity=".85" transform="rotate(105 283.3 200.7)"/>
+<rect x="145.0" y="200.3" width="6" height="2.4" rx="1.2" fill="#ffe9b8" opacity=".85" transform="rotate(75 145.0 200.3)"/>
+<rect x="116.7" y="217.2" width="6" height="2.4" rx="1.2" fill="#ffd9e4" opacity=".85" transform="rotate(149 116.7 217.2)"/>
+<rect x="312.0" y="227.5" width="6" height="2.4" rx="1.2" fill="#ffd9e4" opacity=".85" transform="rotate(105 312.0 227.5)"/>
+<rect x="227.6" y="215.8" width="6" height="2.4" rx="1.2" fill="#ffd9e4" opacity=".85" transform="rotate(176 227.6 215.8)"/>
+<rect x="222.9" y="202.7" width="6" height="2.4" rx="1.2" fill="#fff" opacity=".85" transform="rotate(75 222.9 202.7)"/>
+<rect x="122.9" y="211.4" width="6" height="2.4" rx="1.2" fill="#ffe9b8" opacity=".85" transform="rotate(147 122.9 211.4)"/>
+<rect x="119.5" y="224.6" width="6" height="2.4" rx="1.2" fill="#ffd9e4" opacity=".85" transform="rotate(34 119.5 224.6)"/>
+<rect x="220.9" y="199.1" width="6" height="2.4" rx="1.2" fill="#ffe9b8" opacity=".85" transform="rotate(11 220.9 199.1)"/>
+<rect x="209.2" y="222.6" width="6" height="2.4" rx="1.2" fill="#8fd6ff" opacity=".85" transform="rotate(140 209.2 222.6)"/>
+<rect x="229.5" y="218.7" width="6" height="2.4" rx="1.2" fill="#ffe9b8" opacity=".85" transform="rotate(54 229.5 218.7)"/>
+<rect x="255.4" y="208.2" width="6" height="2.4" rx="1.2" fill="#fff" opacity=".85" transform="rotate(103 255.4 208.2)"/>
+<rect x="208.9" y="213.2" width="6" height="2.4" rx="1.2" fill="#fff" opacity=".85" transform="rotate(81 208.9 213.2)"/>
+<rect x="319.5" y="201.9" width="6" height="2.4" rx="1.2" fill="#c9a2ff" opacity=".85" transform="rotate(75 319.5 201.9)"/>
+<rect x="130.7" y="220.4" width="6" height="2.4" rx="1.2" fill="#ffd9e4" opacity=".85" transform="rotate(7 130.7 220.4)"/>
+<rect x="270.3" y="224.7" width="6" height="2.4" rx="1.2" fill="#c9a2ff" opacity=".85" transform="rotate(158 270.3 224.7)"/>
+<rect x="173.5" y="213.5" width="6" height="2.4" rx="1.2" fill="#8fd6ff" opacity=".85" transform="rotate(89 173.5 213.5)"/>
+<rect x="111.7" y="200.7" width="6" height="2.4" rx="1.2" fill="#ffd9e4" opacity=".85" transform="rotate(49 111.7 200.7)"/>
+<rect x="109.8" y="231.1" width="6" height="2.4" rx="1.2" fill="#8fd6ff" opacity=".85" transform="rotate(116 109.8 231.1)"/>
+<rect x="160.9" y="215.3" width="6" height="2.4" rx="1.2" fill="#ffd9e4" opacity=".85" transform="rotate(120 160.9 215.3)"/>
+<rect x="310.5" y="213.8" width="6" height="2.4" rx="1.2" fill="#8fd6ff" opacity=".85" transform="rotate(110 310.5 213.8)"/>
+<rect x="109.4" y="234.4" width="6" height="2.4" rx="1.2" fill="#ffe9b8" opacity=".85" transform="rotate(23 109.4 234.4)"/>
+<rect x="186.7" y="241.8" width="6" height="2.4" rx="1.2" fill="#ffe9b8" opacity=".85" transform="rotate(89 186.7 241.8)"/>
+<rect x="198.4" y="223.5" width="6" height="2.4" rx="1.2" fill="#8fd6ff" opacity=".85" transform="rotate(159 198.4 223.5)"/>
+<rect x="293.0" y="209.9" width="6" height="2.4" rx="1.2" fill="#c9a2ff" opacity=".85" transform="rotate(75 293.0 209.9)"/>
+<g id="candles" class="candles">
+<g class="candle" transform="translate(166 0)">
+<rect x="-3.6" y="81" width="7.2" height="40" rx="3" fill="#ff9dbb"/>
+<path d="M-3.6 89h7.2M-3.6 99h7.2M-3.6 109h7.2" stroke="#fff6e6" stroke-width="2.6" opacity=".9"/>
+<line x1="0" y1="81" x2="0" y2="75" stroke="#4a3320" stroke-width="2"/>
+<g class="flame"><ellipse cx="0" cy="66" rx="5" ry="9.5" fill="url(#gFlame)" filter="url(#fGlow)"/></g>
+<g class="smoke"><path d="M0 73c-6-9 6-13 0-22" stroke="#d8d0e6" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g class="candle" transform="translate(188 0)">
+<rect x="-3.6" y="77" width="7.2" height="44" rx="3" fill="#ffe9b8"/>
+<path d="M-3.6 85h7.2M-3.6 95h7.2M-3.6 105h7.2" stroke="#e2b45c" stroke-width="2.6" opacity=".9"/>
+<line x1="0" y1="77" x2="0" y2="71" stroke="#4a3320" stroke-width="2"/>
+<g class="flame"><ellipse cx="0" cy="62" rx="5" ry="9.5" fill="url(#gFlame)" filter="url(#fGlow)"/></g>
+<g class="smoke"><path d="M0 69c-6-9 6-13 0-22" stroke="#d8d0e6" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g class="candle" transform="translate(210 0)">
+<rect x="-3.6" y="83" width="7.2" height="38" rx="3" fill="#c9a2ff"/>
+<path d="M-3.6 91h7.2M-3.6 101h7.2M-3.6 111h7.2" stroke="#fff6e6" stroke-width="2.6" opacity=".9"/>
+<line x1="0" y1="83" x2="0" y2="77" stroke="#4a3320" stroke-width="2"/>
+<g class="flame"><ellipse cx="0" cy="68" rx="5" ry="9.5" fill="url(#gFlame)" filter="url(#fGlow)"/></g>
+<g class="smoke"><path d="M0 75c-6-9 6-13 0-22" stroke="#d8d0e6" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g class="candle" transform="translate(232 0)">
+<rect x="-3.6" y="77" width="7.2" height="44" rx="3" fill="#ffe9b8"/>
+<path d="M-3.6 85h7.2M-3.6 95h7.2M-3.6 105h7.2" stroke="#e2b45c" stroke-width="2.6" opacity=".9"/>
+<line x1="0" y1="77" x2="0" y2="71" stroke="#4a3320" stroke-width="2"/>
+<g class="flame"><ellipse cx="0" cy="62" rx="5" ry="9.5" fill="url(#gFlame)" filter="url(#fGlow)"/></g>
+<g class="smoke"><path d="M0 69c-6-9 6-13 0-22" stroke="#d8d0e6" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g class="candle" transform="translate(254 0)">
+<rect x="-3.6" y="81" width="7.2" height="40" rx="3" fill="#ff9dbb"/>
+<path d="M-3.6 89h7.2M-3.6 99h7.2M-3.6 109h7.2" stroke="#fff6e6" stroke-width="2.6" opacity=".9"/>
+<line x1="0" y1="81" x2="0" y2="75" stroke="#4a3320" stroke-width="2"/>
+<g class="flame"><ellipse cx="0" cy="66" rx="5" ry="9.5" fill="url(#gFlame)" filter="url(#fGlow)"/></g>
+<g class="smoke"><path d="M0 73c-6-9 6-13 0-22" stroke="#d8d0e6" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g>
+</g>
+<polygon points="120.0,141.0 122.2,147.8 129.0,150.0 122.2,152.2 120.0,159.0 117.8,152.2 111.0,150.0 117.8,147.8" fill="#fff2c8" opacity=".85"/>
+<polygon points="300.0,153.0 301.7,158.3 307.0,160.0 301.7,161.7 300.0,167.0 298.3,161.7 293.0,160.0 298.3,158.3" fill="#ffd9e4" opacity=".9"/>
+<polygon points="86.0,230.0 87.4,234.6 92.0,236.0 87.4,237.4 86.0,242.0 84.6,237.4 80.0,236.0 84.6,234.6" fill="#fff2c8" opacity=".7"/>
+<polygon points="336.0,240.5 337.3,244.7 341.5,246.0 337.3,247.3 336.0,251.5 334.7,247.3 330.5,246.0 334.7,244.7" fill="#ffe9b8" opacity=".8"/>
+</svg>
+
+      <div class="cake-wish" id="cakeWish">
+        <p>许个愿吧 —— 蜡烛已经替你听见了。</p>
+      </div>
+
+      <button class="btn btn--gold cake-btn" id="blowBtn" type="button">
+        <span id="blowLabel">吹 蜡 烛</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ── 尾声 ── -->
+  <footer class="outro" id="outro">
+    <p class="outro__kicker">CHEERS TO 20</p>
+    <p class="outro__num">20</p>
+    <p class="outro__text">愿你此后的每一年，都比这一年更亮。</p>
+    <div class="outro__line"></div>
+    <p class="outro__meta">2026 · 冬 &nbsp;|&nbsp; 为 胡传青 而做 &nbsp;|&nbsp; <span class="outro__heart">♥</span></p>
+  </footer>
+</main>
+
+<!-- ══════════════ 控件与特效层 ══════════════ -->
+<button class="music" id="musicBtn" type="button" aria-label="背景音乐开关" aria-pressed="false">
+  <span class="music__bars"><i></i><i></i><i></i><i></i></span>
+  <span class="music__txt">音乐</span>
+</button>
+
+<canvas class="fx" id="fx" aria-hidden="true"></canvas>
+
+<noscript>
+  <style>
+    .veil { display: none !important; }
+    .stage { opacity: 1 !important; filter: none !important; transform: none !important; }
+    body { overflow: auto !important; }
+    .reveal, .frame, .name__char { opacity: 1 !important; transform: none !important; }
+  </style>
+</noscript>
+
+<script src="script.js"></script>
+</body>
+</html>
